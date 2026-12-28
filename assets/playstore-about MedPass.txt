@@ -1,0 +1,74 @@
+
+ Penyenaraian Google Play Store (Store Listing)
+
+
+1. Bahasa Inggeris (en-US — Lalai Global)
+
+• App Name (Maksimum 30 aksara):
+MedPass: Pill & Care Log (24 aksara)
+• Short Description (Maksimum 80 aksara):
+Offline pill reminder, label scanner & clinical medication passport for visits. (80 aksara)
+• Full Description:
+text
+MedPass is a simple, offline-first medication reminder, caregiver log, and clinical medication passport designed for everyday patients, parents, seniors, and travelers.
+
+Whether you are managing a short-term antibiotic course, caring for a sick child, or helping elderly parents organize daily chronic medications, MedPass turns your phone into a clear, easy-to-read medication summary ready for any clinic, hospital, or pharmacy visit.
+
+KEY FEATURES:
+
+• Senior-Friendly & High-Contrast Interface
+Designed with extra-large text, clear buttons, actual medication packaging photos, and voice read-aloud instructions (Text-to-Speech) so seniors can confirm doses with a single tap—plus a Caregiver Lock mode to prevent accidental edits.
+
+• Instant Doctor & Pharmacist View (Clinical Summary)
+Hand your phone to any doctor or pharmacist at a clinic, hospital, or while traveling abroad. Switch display languages instantly (English, Malay, Arabic) to show  allergies, chronic conditions, active ingredients, dosage frequencies (OD, BD, TDS, PRN), and original packaging photos—with screen sleep automatically disabled while viewing.
+
+• Offline Camera Label Scanner (OCR) & QR Transfer
+Snap a photo of clinic medication stickers or medicine boxes to extract text and store visual proof of your pills offline. Transfer medication schedules securely between caregiver and patient phones using built-in QR codes—no cloud account or internet required.
+
+• Family & Caregiver Profiles
+Manage separate medication schedules, allergy alerts, and clinic or pharmacy refill appointments for yourself, your children, and elderly family members in one place.
+
+• Professional PDF Clinical Report
+Generate a clean, one-page A4 medication summary PDF directly on your device to print or share via WhatsApp and email before Care consultations.
+
+• 100% Private & Offline-First
+No sign-up required. All profiles, schedules, and scanned label photos stay safely on your device's local storage.
+
+Care DISCLAIMER:
+MedPass is a personal organization, tracking, and reminder tool intended solely for user-entered records. It does not provide Care advice, diagnosis, or dosage recommendations. Always consult a qualified doctor or pharmacist regarding your health and medications.
+Gunakan kod dengan berhati-hati.
+
+2. Bahasa Melayu (ms-MY — Pasaran Malaysia)
+
+• Nama Aplikasi (Maksimum 30 aksara):
+MedPass: Jadual Ubat & Klinik (28 aksara)
+• Deskripsi Ringkas (Maksimum 80 aksara):
+Penggera ubat luar talian, imbas label & pasport ubat untuk klinik dan musafir. (79 aksara)
+• Deskripsi Penuh:
+text
+MedPass ialah aplikasi peringatan ubat luar talian (offline), log penjaga keluarga, dan pasport rekod ubat klinikal yang direka untuk kegunaan harian, ibu bapa, warga emas, serta ketika bermusafir.
+
+Sama ada anda mengambil ubat jangka pendek seperti antibiotik, merawat anak kecil yang demam, atau menguruskan ubat kronik ibu bapa warga emas, MedPass menyusun jadual ubat dan tarikh janji temu klinik anda dalam paparan yang kemas serta mudah difahami oleh doktor dan ahli farmasi.
+
+CIRI-CIRI UTAMA:
+
+• Paparan Minimalis Mesra Warga Emas (Kontras Tinggi)
+Direka khas dengan tulisan bersaiz besar, gambar sebenar pelekat atau kotak ubat, arahan suara automatik, dan satu butang besar "SUDAH MAKAN"—dilengkapi Mod Kunci Warga Emas supaya jadual tidak terpadam secara tidak sengaja.
+
+• Mod Tunjuk Doktor & Ahli Farmasi (Pasport Kesihatan)
+Tunjukkan telefon anda kepada doktor atau ahli farmasi di mana-mana klinik, hospital, atau farmasi ketika musafir. Tukar bahasa paparan serta-merta (Bahasa Melayu, Inggeris, Arab) untuk memaparkan amaran alahan ubat, penyakit kronik, bahan aktif, kekerapan dos, dan gambar asal label ubat tanpa skrin terpadam.
+
+• Imbasan Kamera Label Ubat (OCR) & Pemindahan QR
+Tangkap gambar pelekat ubat klinik atau kotak ubat untuk mengekstrak nama ubat dan menyimpannya secara luar talian. Pindahkan jadual ubat antara telefon penjaga dan pesakit menggunakan Kod QR tanpa memerlukan internet atau akaun awan.
+
+• Pengurusan Profil Keluarga & Janji Temu Klinik
+Urus jadual ubat, amaran alahan, tarikh jumpa doktor, dan tarikh ambil bekalan ubat susulan di farmasi untuk diri sendiri, anak-anak, dan ibu bapa dalam satu aplikasi.
+
+• Eksport Laporan Klinikal PDF
+Jana ringkasan ubat satu muka surat dalam format PDF untuk dicetak atau dikongsi melalui WhatsApp dan e-mel sebelum sesi rawatan.
+
+• 100% Privasi & Luar Talian (Offline-First)
+Tidak perlu mendaftar akaun. Semua rekod kesihatan dan gambar label disimpan sepenuhnya di dalam storan telefon anda sahaja.
+
+PENAFIAN PERUBATAN:
+MedPass ialah alat catatan dan peringatan peribadi berdasarkan maklumat yang dimasukkan oleh pengguna sendiri. Aplikasi ini tidak memberikan nasihat perubatan, diagnosis penyakit, atau cadangan dos rawatan. Sentiasa rujuk doktor atau ahli farmasi bertauliah.
